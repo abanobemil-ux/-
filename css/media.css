@@ -1,0 +1,150 @@
+@media screen and (max-width: 1279px) {
+  /* start of side-bar */
+  #sidebar {
+    width: 10%;
+    overflow-x: hidden;
+  }
+  #sidebar ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  #sidebar .logo-icon {
+    padding-inline: 5px;
+  }
+
+  .sidebar span,
+  .logo-text,
+  .navbar-menu li span,
+  .quick-actions span {
+    display: none;
+  }
+  .quick-actions h3 {
+    display: none;
+  }
+
+  .sidebar a {
+    justify-content: center;
+  }
+
+  .logo {
+    justify-content: center;
+  }
+  /* end of side-bar */
+  /* start of main-content */
+  #main-content {
+    width: 90%;
+  }
+  /* end of main-content */
+  /* start of cards-section */
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card-value {
+    font-size: 28px;
+  }
+  /* start of dashboard-grid */
+  #dashboard-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  #table {
+    grid-columns: span 1;
+  }
+
+  .bills-card {
+    grid-columns: span 1;
+  }
+  .dashboard-grid2 {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+  }
+
+  #budget-overview-card {
+    grid-area: auto;
+  }
+  #income-card {
+    grid-area: auto;
+  }
+  #payment-methods-card {
+    grid-area: auto;
+  }
+  #account-summary-card {
+    grid-area: auto;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  /* start of side-bar */
+  #sidebar {
+    display: none;
+  }
+  /* end of side-bar*/
+  /* start of header-section */
+  #main-content {
+    width: 100%;
+  }
+  .header-content {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+  }
+  .right {
+    display: flex;
+    flex-wrap: wrap;
+    /* flex-direction: column; */
+    /* justify-content: space-around; */
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .status {
+    order: 3;
+  }
+  .title {
+    align-self: self-start;
+    order: 0;
+  }
+  /* end of header-section */
+  /* start of cards-section */
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 25px;
+  }
+
+  .card-value {
+    font-size: 24px;
+  }
+  /* end of cards-section */
+  /* start of dashboard-grid */
+  #dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  #table {
+    grid-template-columns: 1fr;
+    /* overflow-x: auto; */
+    /* min-width: 600px; */
+    gap: 12px;
+  }
+  .table-container {
+    overflow-x: auto;
+    display: block;
+    /* -webkit-overflow-scrolling: touch; */
+  }
+
+  #notifications-card {
+    grid-column: span 1;
+    gap: 12px;
+  }
+  .bills-card {
+    grid-template-columns: 1fr;
+    margin: 0;
+    gap: 12px;
+  }
+  .dashboard-grid2 {
+    grid-template-columns: 1fr;
+  }
+}
